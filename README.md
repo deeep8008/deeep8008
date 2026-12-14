@@ -1,41 +1,48 @@
-<h1 align="center">Deepak Reddy</h1>
+Ran check if profile repo exists locally
 
-<p align="center"><strong>Python &amp; algorithms · Backend engineering · Applied AI</strong></p>
-<p align="center">B.Tech CSE (AI &amp; ML) · CMR Institute of Technology, Hyderabad · Class of 2027</p>
+Here is a clean, minimalist, zero-goofy-badges version—pure GitHub-native markdown, sharp typography, inline tech tags, and your real numbers:
 
-<p align="center">
-  <a href="https://leetcode.com/u/deepak_9080/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-29234A?style=flat-square&amp;logo=leetcode&amp;logoColor=FFA116"></a>
-  <a href="https://www.linkedin.com/in/deepak-reddy-a2bba9395/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-29234A?style=flat-square&amp;logoColor=white"></a>
-</p>
+```markdown
+### Deepak Reddy
+**Backend Systems · Applied AI · Hyderabad, India**
+
+CS (AI & ML) undergrad at CMR Institute of Technology (2027). I build durable backend infrastructure, concurrent data systems, and grounded AI developer tools. 500+ problems solved on LeetCode.
+
+[LinkedIn](https://www.linkedin.com/in/deepak-reddy-a2bba9395/) · [LeetCode](https://leetcode.com/u/deepak_9080/) · [PyPI](https://pypi.org/project/yhwach/) · [Email](mailto:jinxdeep.dev@gmail.com)
 
 ---
 
-I like taking problems apart until I can explain why the solution works. Python and algorithms are where I started. I’m working toward software engineering roles focused on backend systems and applied AI.
+### Selected Work
 
-## What I’m working on
+**[Yhwach](https://github.com/deeep8008/Yhwach-Autonomous-CLI-Coding-Agent-Docker-Sandbox)** — *Sandboxed CLI Coding Agent & MCP Server* ([PyPI](https://pypi.org/project/yhwach/))  
+`Python` · `OpenRouter` · `Docker` · `FastMCP` · `Pytest`
+- Resolves **45/50 (90.0%)** backend and algorithmic bug benchmarks in **4.48 avg turns** at **$0.0038/fix** with zero test-tamper bypasses.
+- Hybrid `:free` → frontier model routing with an 18 RPM token-bucket limiter and `tool_call_id`-safe compaction lifted 15-bug pass rate from **80.0% → 100.0%** while cutting turns by **49%**.
+- Hardened via `ast.parse()` patching, `--network none` Docker sandboxing, and **73** `pytest` suites.
 
-| Focus | What I’m digging into |
+**[Hermes](https://github.com/deeep8008/Hermes)** — *High-Concurrency Webhook Delivery Engine*  
+`TypeScript` · `Fastify v5` · `PostgreSQL 16` · `Redis 7` · `Vitest`
+- Durable webhook ingestion and delivery service using `ON CONFLICT (endpoint_id, idempotency_key)` deduplication (`409` on mismatch), `FOR UPDATE SKIP LOCKED` claiming, and `locked_until` crash-recovery leases.
+- Atomic Redis Lua token-bucket rate limiter, timestamped `HMAC-SHA256` signing, SSRF IP/DNS guards, jittered backoff, and dead-letter replay.
+- Verified across **12** Vitest unit, 3-worker-process, and chaos tests + CI; **1,200/1,200** events delivered (**0** lost, **0** duplicate `200`s) at **472 events/s** ingest and **356 events/s** E2E (`1,045ms` p95) under 5% injected `500`s.
+
+**[SkillCheck.ai](https://github.com/deeep8008/SkillCheck.ai)** — *Evidence-Grounded Resume Analyzer* ([Live](https://skillcheck-ai.onrender.com))  
+`Node.js` · `Express` · `MongoDB` · `React` · `OpenAI`
+- Retrieval-first evaluation pipeline using 256-dim cosine similarity, strict `json_schema` outputs, and server-side quote-grounding checks before persistence.
+- Memory-only 3 MB PDF extraction, per-user concurrency/cost caps, JWT + Google OAuth, and **33** `node:test` suites.
+
+---
+
+### Stack
+
+| Area | Tools |
 | :--- | :--- |
-| **Algorithms** | **500 problems solved on LeetCode.** I gravitate toward binary search and backtracking, and I’m spending more time on dynamic programming. |
-| **Backend** | Designing REST APIs, modeling data, and thinking through how systems handle failed requests. |
-| **Applied AI** | Retrieval-augmented generation (RAG), grounding answers in source material, and evaluating whether retrieval actually improves the answer. |
+| **Languages** | Python, TypeScript, JavaScript, SQL, Java, Lua |
+| **Backend & Data** | Node.js, Fastify, Express, PostgreSQL, Redis, MongoDB, MySQL, Zod, Pydantic |
+| **AI & Agents** | Tool Calling, FastMCP, OpenRouter / OpenAI APIs, Embeddings, Evals |
+| **Infra & Testing** | Docker, Docker Compose, GitHub Actions CI, Vitest, Pytest, `node:test` |
 
-## Tech stack
+---
 
-| | |
-| :--- | :--- |
-| **Languages** | ![Python, Java, JavaScript](https://skillicons.dev/icons?i=py,java,js&theme=dark) |
-| **Backend & database** | ![Node.js, Express, MongoDB](https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark) |
-| **Frontend** | ![React, HTML, CSS, Tailwind CSS](https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark) |
-| **Developer tools** | ![Git, GitHub, VS Code](https://skillicons.dev/icons?i=git,github,vscode&theme=dark) |
-
-## Outside coding
-
-I track anime and manga on AniList, log movies and games, and occasionally spend way too long arguing about a plot point.
-
-[![AniList](https://img.shields.io/badge/AniList-02A9FF?style=flat-square&logo=anilist&logoColor=white)](https://anilist.co/user/denji90801/)
-[![Letterboxd](https://img.shields.io/badge/Letterboxd-1F282D?style=flat-square&logo=letterboxd&logoColor=white)](https://letterboxd.com/deepak_8008/)
-[![Serializd](https://img.shields.io/badge/Serializd-6C5CE7?style=flat-square)](https://www.serializd.com/user/deepak8008/profile)
-[![Backloggd](https://img.shields.io/badge/Backloggd-343840?style=flat-square)](https://backloggd.com/u/gene_669/)
-
-[X](https://x.com/DeepakRedd95182) · [Instagram](https://instagram.com/deeep_379)
+<sub>Outside work: [AniList](https://anilist.co/user/denji90801/) · [Letterboxd](https://letterboxd.com/deepak_8008/) · [Serializd](https://www.serializd.com/user/deepak8008/profile) · [Backloggd](https://backloggd.com/u/gene_669/) · [X](https://x.com/DeepakRedd95182)</sub>
+```
